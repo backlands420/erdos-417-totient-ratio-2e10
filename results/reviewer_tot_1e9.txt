@@ -1,0 +1,31 @@
+primes <= X+1: 50847534
+#m with phi(m)<=X: 1943603114
+#values with odd preimage: 139847899
+x=1000000 V=180184 V'=163861 E=0
+x=10000000 V=1634372 V'=1485793 E=0
+   no-odd-preimage totient 16842752
+   no-odd-preimage totient 33685504
+x=50000000 V=7699989 V'=6996848 E=2
+   no-odd-preimage totient 16842752
+   no-odd-preimage totient 33685504
+   no-odd-preimage totient 67371008
+x=100000000 V=15037909 V'=13663779 E=3
+   no-odd-preimage totient 16842752
+   no-odd-preimage totient 33685504
+   no-odd-preimage totient 67371008
+   no-odd-preimage totient 134742016
+   no-odd-preimage totient 269484032
+x=500000000 V=71399658 V'=64854191 E=5
+   no-odd-preimage totient 16842752
+   no-odd-preimage totient 33685504
+   no-odd-preimage totient 67371008
+   no-odd-preimage totient 134742016
+   no-odd-preimage totient 269484032
+   no-odd-preimage totient 538968064
+x=1000000000 V=139847905 V'=127008756 E=6
+min V/V' on [100000000,1000000000] = 1.100563259763014 = 15045753/13670957 at x=100054243..100054247 (last tie)
+max V/V' on [100000000,1000000000] = 1.101097803939457 = 134516297/122165621 at x=960724576..960724576 (last tie)
+
+real	2m2.172s
+user	2m1.143s
+sys	0m0.378s
